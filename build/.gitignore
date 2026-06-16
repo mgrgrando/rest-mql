@@ -1,0 +1,8 @@
+# Intermediarios gerados por build.ps1
+obj/
+
+# Artefatos soltos de diagnostico (apenas a DLL final em bin/ e versionada)
+/restmql.dll
+/restmql.il
+/restmql.res
+/src/
